@@ -1,0 +1,3 @@
+# Prompt
+
+Create a polished, responsive personal profile website using Create React App and React. Implement `App.js` as a class-based React component. The component state must contain a `person` object with `fullName`, `bio`, `imgSrc`, and `profession` fields, a boolean `shows` value, and a seconds counter. Add an accessible button that toggles `shows`; reveal the person's profile card when it is true. Use `componentDidMount` and `setInterval` to count elapsed seconds, and clear the interval in `componentWillUnmount`. Display the person's photo, name, profession, and biography. Use clean, beginner-friendly code, responsive styling, attractive typography, warm colors, subtle gradients and animation. Include setup instructions for `npm install` and `npm start`.

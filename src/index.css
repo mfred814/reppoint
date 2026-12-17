@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+html { min-width: 320px; min-height: 100%; }
+body { margin: 0; min-width: 320px; min-height: 100vh; font-family: 'DM Sans', Arial, sans-serif; }
+button { font: inherit; }
+::selection { color: #171814; background: #c89566; }
